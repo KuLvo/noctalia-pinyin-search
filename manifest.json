@@ -7,6 +7,7 @@
   "minNoctaliaVersion": "4.5.0",
   "author": "kulvo",
   "official": false,
+  "repository": "https://github.com/KuLvo/noctalia-pinyin-search",
   "license": "MIT",
   "entryPoints": {
     "main": "Main.qml",
