@@ -1,0 +1,30 @@
+{
+  "id": "pinyin-search",
+  "name": "拼音搜索",
+  "version": "0.1.0",
+  "description": "Search desktop apps by Chinese name, full pinyin, or pinyin initials",
+  "tags": ["Launcher", "Utilities"],
+  "minNoctaliaVersion": "4.5.0",
+  "author": "kulvo",
+  "official": false,
+  "repository": "https://github.com/KuLvo/noctalia-pinyin-search",
+  "license": "MIT",
+  "entryPoints": {
+    "main": "Main.qml",
+    "launcherProvider": "LauncherProvider.qml",
+    "settings": "Settings.qml"
+  },
+  "dependencies": {
+    "plugins": []
+  },
+  "metadata": {
+    "commandPrefix": "py",
+    "defaultSettings": {
+      "includeInSearch": true,
+      "prefix": "py",
+      "pythonCommand": "python3",
+      "minQueryLength": 1,
+      "maxResults": 60
+    }
+  }
+}
